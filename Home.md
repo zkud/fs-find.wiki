@@ -1,7 +1,7 @@
 Welcome to the fs-find wiki!
 
-Here the lib's functionality is described.
+fs-find is an open source file system searching library with such features as custom queries, FILTER-MAP-REDUCE approach support and caching.
 
-The lib includes the following modules (version 0.1.0), which have their own pages:
+The library includes the following modules (version 0.1.0), which have their own pages:
 - core
 - regex
