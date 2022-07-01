@@ -1,1 +1,5 @@
-core classes Query, Searcher, FileSystem...
+# Searching
+
+# File Systems
+
+# Caching
